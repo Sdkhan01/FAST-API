@@ -1,0 +1,57 @@
+{
+  "P001": {
+    "id": "P001",
+    "name": "Amit Sharma",
+    "city": "Delhi",
+    "age": 28,
+    "gender": "Male",
+    "height": 1.75,
+    "weight": 70,
+    "bmi": 22.86,
+    "verdict": "Fit"
+  },
+  "P002": {
+    "id": "P002",
+    "name": "Priya Verma",
+    "city": "Lucknow",
+    "age": 32,
+    "gender": "Female",
+    "height": 1.68,
+    "weight": 85,
+    "bmi": 30.12,
+    "verdict": "Obese"
+  },
+  "P003": {
+    "id": "P003",
+    "name": "Rohit Kumar",
+    "city": "Patna",
+    "age": 24,
+    "gender": "Male",
+    "height": 1.70,
+    "weight": 50,
+    "bmi": 17.30,
+    "verdict": "Underweight"
+  },
+  "P004": {
+    "id": "P004",
+    "name": "Neha Singh",
+    "city": "Bhopal",
+    "age": 29,
+    "gender": "Female",
+    "height": 1.60,
+    "weight": 62,
+    "bmi": 24.22,
+    "verdict": "Fit"
+  },
+  "P005": {
+    "id": "P005",
+    "name": "Arjun Patel",
+    "city": "Ahmedabad",
+    "age": 35,
+    "gender": "Male",
+    "height": 1.72,
+    "weight": 95,
+    "bmi": 32.11,
+    "verdict": "Obese"
+  }
+}
